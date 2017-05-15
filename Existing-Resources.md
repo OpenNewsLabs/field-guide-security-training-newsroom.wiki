@@ -9,6 +9,9 @@ As we add resources to this list, ideally they'd each include a sentence about w
 - http://wmcspeechproject.com/tools-resources/
 - https://holistic-security.tacticaltech.org/
 
+## Good Guides to Specific Technologies
+- [Two-Factor Authentication for Newsroom](https://source.opennews.org/articles/two-factor-authentication-newsrooms/) -- Martin Shelton, OpenNews May 11, 2017.
+
 # Organizations That Do This Work
 
 - EFF maintains the Surveillance Self Defense guide
