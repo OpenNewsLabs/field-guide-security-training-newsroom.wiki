@@ -9,6 +9,33 @@ As we add resources to this list, ideally they'd each include a sentence about w
 - http://wmcspeechproject.com/tools-resources/
 - https://holistic-security.tacticaltech.org/
 
+
+Committee to Protect Journalists (CPJ) Emergency Response Team https://cpj.org/emergency-response/
+
+Rory Byrne & team at Security First's free app Umbrella https://secfirst.org/team.html
+
+Rory Peck Trust
+The team at RPT offer resources, basic info, links to up to other people's up-to-date guides, they also can get freelancers scholarships to trainings they wouldn't normally be able to afford.
+https://rorypecktrust.org/
+
+Global Journalists Security
+https://www.journalistsecurity.net/
+
+Security First offers paid services & even penetration testing https://secfirst.org/training.html
+
+
+# PSYCHOLOGICAL/EMOTIONAL
+SAFETY & CARE
+# does this convening also cover ? If so please add Dart Center at Columbia trauma, PTSD, & emotional care
+https://dartcenter.org/
+
+# PHYSICAL SECURITY TOO
+# physical security & hostile environment &
+https://www.internationalsos.com/ &
+https://www.controlrisks.com/
+also http://www.oncallinternational.com/
+
+
 ## Good Guides to Specific Technologies
 - [Two-Factor Authentication for Newsroom](https://source.opennews.org/articles/two-factor-authentication-newsrooms/) -- Martin Shelton, OpenNews (May 11, 2017).
 
@@ -18,5 +45,4 @@ As we add resources to this list, ideally they'd each include a sentence about w
 - Freedom of the Press Foundation provides training to Newsrooms
 
 # Events To Watch
-Are there events where 
 - [Rights Con](https://www.rightscon.org/)
