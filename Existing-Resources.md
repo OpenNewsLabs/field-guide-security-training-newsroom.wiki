@@ -23,6 +23,8 @@ https://www.journalistsecurity.net/
 
 Security First offers paid services & even penetration testing https://secfirst.org/training.html
 
+GIJN Resources related with Safety and Security
+https://helpdesk.gijn.org/support/solutions/articles/14000036509-safety-and-security
 
 # PSYCHOLOGICAL/EMOTIONAL
 SAFETY & CARE
