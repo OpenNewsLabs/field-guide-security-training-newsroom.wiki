@@ -48,4 +48,4 @@ also http://www.oncallinternational.com/
 
 # Events To Watch
 - [Rights Con](https://www.rightscon.org/)
-- [Global Investigative Journalism Conference] (http://gijc2017.org/) It is not specialized in digital security but there usually are some interesting, useful and very handy workshops.
+- [Global Investigative Journalism Conference](http://gijc2017.org/) It is not specialized in digital security but there usually are some interesting, useful and very handy workshops.
