@@ -1,3 +1,6 @@
+
+Training Resources
+
 **Autoprotección Digital Contra La Vigilancia**<br />  
 Original version: Surveillance Self-Defense:  Tips, Tools and How-tos for Safer Online Communication<br>   
 https://ssd.eff.org/es<br>
