@@ -1,4 +1,5 @@
 
+
 Training Resources
 
 **Autoprotección Digital Contra La Vigilancia**<br />  
@@ -45,15 +46,15 @@ ADC Asociacion de Derechos Civiles
 Fundacion Sadowsky (Specialized in Technology)
 
 
-Que Es Pegasus
+# Que Es Pegasus
+Lectura Recomendada
 
 https://www.laizquierdadiario.com/Pegasus-el-software-espia-que-utiliza-el-Gobierno
 https://nakedsecurity.sophos.com/2018/08/03/amnesty-international-spearphished-with-government-spyware/
 https://www.forbes.com/sites/thomasbrewster/2018/08/01/amnesty-activist-targeted-in-whatsapp-based-hack/#b2151f96353b
 https://en.wikipedia.org/wiki/Pegasus_(spyware) - Page does not exist in Spanish, I can translate it if a native speaker checks it - Amy
-
-
 https://www.bbc.com/mundo/noticias-40341302
+
 
 
 
