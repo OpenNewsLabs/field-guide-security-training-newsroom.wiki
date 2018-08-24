@@ -1,8 +1,8 @@
-**Autoprotección Digital Contra La Vigilancia**<br />  
+**Autoprotección Digital Contra La Vigilancia**<br />
 Original version: Surveillance Self-Defense:  Tips, Tools and How-tos for Safer Online Communication<br>   
 https://ssd.eff.org/es<br>
 *Electronic Frontier Foundation*<br>
-Lee los conceptos BÁSICOS para descubrir cómo funciona la vigilancia en línea. Sumérgete en nuestros GUÍAS para obtener instrucciones sobre cómo instalar nuestra selección de las mejores y más seguras aplicaciones. Tenemos información más detallada en nuestras secciones de APRENDIZAJE ADICIONAL. 
+Lee los conceptos BÁSICOS para descubrir cómo funciona la vigilancia en línea. Sumérgete en nuestros GUÍAS para obtener instrucciones sobre cómo instalar nuestra selección de las mejores y más seguras aplicaciones. Tenemos información más detallada en nuestras secciones de APRENDIZAJE ADICIONAL.   
 **Fecha de Publicacion:** Not known   
 **Fecha Agregada:** August 24th 2018  
 Seguridad digital, tutoriales, guías
